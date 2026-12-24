@@ -11,7 +11,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from typing import Any, BinaryIO
 
-import httpx
+import httpx2
 import openai
 import pymupdf
 import pytest
@@ -713,8 +713,8 @@ def test_rejected_batch_creation_deletes_the_input(
     write_pdf(client.root / "a.pdf", "Synthetic")
 
     def reject(**kwargs: Any) -> FakeBatch:
-        request = httpx.Request("POST", "https://api.openai.com/v1/batches")
-        response = httpx.Response(400, request=request)
+        request = httpx2.Request("POST", "https://api.openai.com/v1/batches")
+        response = httpx2.Response(400, request=request)
         raise openai.BadRequestError("invalid model", response=response, body=None)
 
     monkeypatch.setattr(client.batches, "create", reject)
