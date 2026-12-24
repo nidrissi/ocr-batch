@@ -1,6 +1,6 @@
 [project]
 name = "ocr-batch"
-version = "0.2.0"
+version = "0.2.1"
 description = "Batch OCR PDFs using PyMuPDF, Mistral, and OpenAI."
 readme = "README.md"
 authors = [

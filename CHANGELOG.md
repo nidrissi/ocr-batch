@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.1
+
+### Dependencies
+
+- The OpenAI provider now accepts SDK 3.x while retaining support for 2.54
+  and later 2.x versions.
+- The lockfile updates OpenAI to 3.74.1, Mistral to 3.12.0, PyMuPDF to 2.2,
+  and Ruff to 0.17.8.
+- The build backend now accepts `uv_build` 0.14.
+
+[Full comparison from v0.2.0 to v0.2.1](https://github.com/nidrissi/ocr-batch/compare/v0.2.0...v0.2.1)
+
 ## 0.2.0
 
 ### Added
